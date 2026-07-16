@@ -1,0 +1,149 @@
+NimbusCart Customer Support FAQ
+================================
+
+About NimbusCart
+-----------------
+NimbusCart is an online retail platform offering electronics, home goods,
+and lifestyle products across India. This document answers the most common
+questions our customers ask about orders, refunds, delivery, memberships,
+account management, and support.
+
+1. Refund Policy
+-----------------
+NimbusCart offers a 7-day return and refund window from the date of
+delivery for most products. To be eligible for a refund, the item must be
+unused, in its original packaging, and accompanied by the original invoice.
+
+Refunds are processed back to the original payment method within 5-7
+business days after the returned item passes our quality check at the
+warehouse. Cash on Delivery (COD) orders are refunded via bank transfer,
+which requires the customer to submit bank account details through the
+"My Orders" section.
+
+Certain categories are non-refundable, including innerwear, perishable
+goods, and customized products, unless they arrive damaged or defective.
+
+Gold members receive an extended 14-day return window instead of the
+standard 7 days. Platinum members receive a 21-day return window and are
+eligible for instant refunds credited as NimbusCart Wallet balance within
+24 hours of the return being picked up, without waiting for the quality
+check to complete.
+
+If a refund is not received within the stated timeline, customers should
+contact support with their order ID for manual escalation.
+
+2. Delivery Timelines
+----------------------
+Standard delivery timelines depend on the customer's location:
+- Metro cities: 2-4 business days
+- Tier 2 and Tier 3 cities: 4-7 business days
+- Remote or rural areas: 7-10 business days
+
+Silver members get standard delivery timelines as described above.
+
+Gold members are eligible for Express Delivery on eligible products,
+reducing metro city delivery to 1-2 business days at no extra cost.
+
+Platinum members receive Priority Delivery, which guarantees next-day
+delivery in metro cities and 2-3 day delivery in Tier 2/3 cities wherever
+serviceable, along with real-time delivery agent tracking.
+
+Delays due to natural calamities, strikes, or courier partner disruptions
+are communicated proactively via SMS and email, and are not counted
+against the delivery SLA.
+
+3. Membership Benefits
+------------------------
+NimbusCart offers three membership tiers: Silver, Gold, and Platinum.
+
+Silver (default tier for all customers):
+- Standard delivery timelines
+- Standard 7-day return window
+- Access to seasonal sales
+
+Gold (paid annual membership):
+- Extended 14-day return window
+- Express Delivery on eligible products
+- Early access to sales events (24 hours before public launch)
+- Dedicated Gold support queue with faster response times
+
+Platinum (invite-only or highest-tier paid membership):
+- Extended 21-day return window with instant wallet refunds
+- Priority Delivery with next-day metro delivery
+- Access to Premium Customer Support (see Section 6)
+- Free membership renewal for referring 3 or more new Gold/Platinum members
+- Exclusive access to Platinum-only product drops and price protection
+  (automatic refund of price difference if a purchased item drops in
+  price within 10 days)
+
+Membership tier is stored against the customer's account and is
+automatically checked by our support systems to apply the correct
+benefits during any interaction.
+
+4. Account Cancellation
+--------------------------
+Customers can cancel their NimbusCart account at any time by visiting
+Account Settings > Manage Account > Delete Account, or by contacting
+support and requesting account closure.
+
+Before an account can be closed:
+- All pending orders must be delivered or cancelled
+- Any outstanding wallet balance must be withdrawn or used
+- Active membership subscriptions (Gold/Platinum) will be cancelled and
+  are non-refundable for the remaining subscription period, unless
+  cancelled within 48 hours of purchase under our cooling-off policy
+
+Once account closure is confirmed, personal data is deleted from active
+systems within 30 days, in line with applicable data protection
+regulations. Order history required for tax and legal record-keeping may
+be retained in anonymized form.
+
+Reactivating a closed account is not possible; customers who wish to
+return will need to create a new account.
+
+5. Support Contact Hours
+---------------------------
+Standard customer support is available via chat and email:
+- Monday to Saturday: 9:00 AM to 9:00 PM IST
+- Sunday: 10:00 AM to 6:00 PM IST
+
+Phone support is available Monday to Saturday, 10:00 AM to 7:00 PM IST.
+
+Average response time for standard support tickets is under 4 hours
+during business hours, and within 24 hours outside business hours.
+
+Support is not available on major national holidays; a notice is posted
+on the website and app homepage in advance.
+
+6. Premium Customer Support Rules (Platinum Members)
+--------------------------------------------------------
+Platinum members are entitled to Premium Customer Support, which includes:
+
+- 24/7 support availability, including holidays, via a dedicated Platinum
+  hotline and priority chat queue
+- Guaranteed first response within 15 minutes during business hours and
+  within 60 minutes outside business hours
+- A dedicated relationship manager assigned for orders above a certain
+  value, reachable directly via phone or email
+- Priority escalation: any unresolved issue is automatically escalated to
+  a senior support specialist if not resolved within 2 hours
+- Proactive order monitoring, where the support team reaches out
+  automatically if a Platinum member's order is delayed, rather than
+  requiring the customer to raise a ticket
+
+Gold members receive a dedicated (but not 24/7) support queue with
+faster-than-standard response times, but do not receive the full Premium
+Customer Support benefits reserved for Platinum members.
+
+Silver members use the standard support channels and contact hours
+described in Section 5.
+
+7. Contacting Support
+-------------------------
+Customers can reach NimbusCart support through:
+- In-app chat (fastest for most queries)
+- Email: support@nimbuscart.example
+- Phone: listed on the Contact Us page, tier-dependent as described above
+
+When contacting support, customers should have their order ID or account
+email ready to speed up verification and resolution.
